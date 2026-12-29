@@ -235,12 +235,6 @@ The dump also includes MySQL triggers that update animal and enclosure counts wh
 - Backend endpoints do not currently use server-side authorization middleware.
 - The repository's existing database and authentication setup should not be deployed as-is to production.
 
-## Authors
-
-- Mahammad Siraj Cheruvu
-- Appala Venkata Avinash
-- Posam Yeswanth Reddy
-
 ## License
 
 This project is licensed under the MIT License.
